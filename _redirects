@@ -14,8 +14,8 @@
 /cases/meupabxemnuvem https://rankingfixer.com/pt/seo-b2b 301
 /cases/internetfibraagora https://rankingfixer.com/pt/seo-b2b 301
 /cases/leadplanodesaude https://rankingfixer.com/pt/seo-b2b 301
-/cases/esquadriasmartins /criacao-de-sites-sorocaba 301
-/cases/buenoswatertechnology /criacao-de-sites 301
+/cases/esquadriasmartins /portfolio/esquadriasmartins 301
+/cases/buenoswatertechnology https://rankingfixer.com/pt/criacao-de-sites 301
 
 # 27/11/2026: os artigos de SEO foram para o site comercial (rankingfixer.com/pt). Mapa e motivo em
 # docs/idiomas.md do repositório rankingfixer.com, seção 8. Este site fica como portfólio e experiência.
@@ -33,3 +33,14 @@
 /seo-local https://rankingfixer.com/pt/seo-local 301
 /como-aparecer-no-google https://rankingfixer.com/pt/como-aparecer-no-google 301
 /perfil-da-empresa-no-google https://rankingfixer.com/pt/perfil-da-empresa-no-google 301
+
+# 28/11/2026: criação de sites, landing page e as páginas de cidade foram para o site comercial
+# (rankingfixer.com/pt; docs/idiomas.md do rankingfixer.com, seção 8, "Serviços com preço").
+/criacao-de-sites https://rankingfixer.com/pt/criacao-de-sites 301
+/criacao-de-landing-page https://rankingfixer.com/pt/criacao-de-landing-page 301
+/criacao-de-sites-campinas https://rankingfixer.com/pt/criacao-de-sites 301
+/criacao-de-sites-sorocaba https://rankingfixer.com/pt/consultoria-seo-sorocaba 301
+/criacao-de-sites-itu https://rankingfixer.com/pt/consultoria-seo-sorocaba 301
+/criacao-de-sites-indaiatuba https://rankingfixer.com/pt/consultoria-seo-sorocaba 301
+/criacao-de-sites-jundiai https://rankingfixer.com/pt/consultoria-seo-sorocaba 301
+/sorocaba-e-regiao https://rankingfixer.com/pt/consultoria-seo-sorocaba 301

@@ -1357,8 +1357,8 @@ a[href='https://rankingfixer.com/pt/auditoria-seo'],
 	--icone: url('/images/icones/auditoria-seo.svg');
 }
 
-a[href='/criacao-de-sites'],
-#servicos > h3:has(+ p a[href='/criacao-de-sites']:last-of-type) {
+a[href='https://rankingfixer.com/pt/criacao-de-sites'],
+#servicos > h3:has(+ p a[href='https://rankingfixer.com/pt/criacao-de-sites']:last-of-type) {
 	--icone: url('/images/icones/criacao-de-sites.svg');
 }
 
@@ -1368,7 +1368,7 @@ a[href^='/site-para-'],
 	--icone: url('/images/icones/site-gratis.svg');
 }
 
-a[href='/criacao-de-landing-page'] {
+a[href='https://rankingfixer.com/pt/criacao-de-landing-page'] {
 	--icone: url('/images/icones/landing-page.svg');
 }
 
@@ -1424,8 +1424,8 @@ a[href='/desenvolvedor-full-stack-sorocaba'],
 	--icone: url('/images/icones/recrutadores.svg');
 }
 
-a[href='/sorocaba-e-regiao'],
-#servicos > h3:has(+ p a[href='/sorocaba-e-regiao']:last-of-type) {
+a[href='https://rankingfixer.com/pt/consultoria-seo-sorocaba'],
+#servicos > h3:has(+ p a[href='https://rankingfixer.com/pt/consultoria-seo-sorocaba']:last-of-type) {
 	--icone: url('/images/icones/regiao.svg');
 }
 
