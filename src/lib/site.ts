@@ -14,7 +14,6 @@ const publicadaEm: Record<string, string> = {
 	'/guest-post': '2026-10-24',
 	'/copywriter-seo': '2026-10-24',
 	'/politica-de-privacidade': '2026-10-28',
-	'/criacao-de-landing-page': '2026-10-29',
 	'/crm-personalizado': '2026-10-29',
 	'/site-gratis-para-empresas': '2026-10-29',
 	'/site-para-advogado': '2026-10-29',
@@ -96,8 +95,8 @@ export const defaultWhatsApp: WhatsApp = {
 export const services = {
 	consultoriaSeo: { path: 'https://rankingfixer.com/pt', name: 'Consultoria de SEO' },
 	auditoriaSeo: { path: 'https://rankingfixer.com/pt/auditoria-seo', name: 'Auditoria de SEO' },
-	criacaoDeSites: { path: '/criacao-de-sites', name: 'Criação de sites' },
-	landingPage: { path: '/criacao-de-landing-page', name: 'Criação de landing page' },
+	criacaoDeSites: { path: 'https://rankingfixer.com/pt/criacao-de-sites', name: 'Criação de sites' },
+	landingPage: { path: 'https://rankingfixer.com/pt/criacao-de-landing-page', name: 'Criação de landing page' },
 	siteGratis: { path: '/site-gratis-para-empresas', name: 'Site grátis para empresas' },
 	otimizacaoDeSites: { path: 'https://rankingfixer.com/pt/otimizacao-de-sites', name: 'Otimização de sites' },
 	sistemasWeb: { path: '/desenvolvimento-de-sistemas-web', name: 'Desenvolvimento de sistemas web' },
@@ -123,7 +122,7 @@ export const guides = {
 
 export const careerPage = { path: '/desenvolvedor-full-stack-sorocaba', name: 'Desenvolvedor full stack em Sorocaba' };
 export const copywriterPage = { path: '/copywriter-seo', name: 'Copywriter SEO' };
-export const regionPage = { path: '/sorocaba-e-regiao', name: 'Atendimento em Sorocaba e região' };
+export const regionPage = { path: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba', name: 'Atendimento em Sorocaba e região' };
 
 // Menu principal em grupos com subitens (cabeçalho e SiteNavigationElement do schema)
 export type MenuItem = { href: string; label: string };
@@ -162,16 +161,10 @@ export const menu: (MenuItem & { itens: MenuItem[] })[] = [
 		]
 	},
 	{
-		href: regionPage.path,
+		href: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba',
 		label: 'Sorocaba e região',
 		itens: [
-			{ href: regionPage.path, label: 'Atendimento no raio de 90 km' },
-			{ href: '/criacao-de-sites-sorocaba', label: 'Criação de sites em Sorocaba' },
-			{ href: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba', label: 'Consultoria de SEO em Sorocaba' },
-			{ href: '/criacao-de-sites-itu', label: 'Criação de sites em Itu' },
-			{ href: '/criacao-de-sites-indaiatuba', label: 'Sites e SEO em Indaiatuba' },
-			{ href: '/criacao-de-sites-jundiai', label: 'Criação de sites em Jundiaí' },
-			{ href: '/criacao-de-sites-campinas', label: 'Criação de sites em Campinas' },
+			{ href: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba', label: 'Sites e SEO em Sorocaba e região' },
 			{ href: 'https://rankingfixer.com/pt/consultoria-seo-sao-paulo', label: 'Consultoria de SEO em São Paulo' }
 		]
 	},
@@ -190,13 +183,9 @@ export const menu: (MenuItem & { itens: MenuItem[] })[] = [
 // Cidades com página própria: só onde há busca real (autocomplete do Google, out/2026)
 // e conteúdo local genuíno — as demais do raio de 90 km ficam na página regional e no schema.
 export const cityPages = [
-	// `anchor`: texto descritivo usado fora do hub regional (evita a mesma âncora exata em todo o site)
-	{ path: '/criacao-de-sites-sorocaba', city: 'Sorocaba', service: 'Criação de sites', km: 0, anchor: 'sites para empresas de Sorocaba' },
-	{ path: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba', city: 'Sorocaba', service: 'Consultoria de SEO', km: 0, anchor: 'otimização de sites e SEO local para empresas de Sorocaba' },
-	{ path: '/criacao-de-sites-itu', city: 'Itu', service: 'Criação de sites', km: 31, anchor: 'sites para turismo, comércio e indústria em Itu' },
-	{ path: '/criacao-de-sites-indaiatuba', city: 'Indaiatuba', service: 'Criação de sites e SEO', km: 52, anchor: 'site e SEO para empresas de Indaiatuba' },
-	{ path: '/criacao-de-sites-jundiai', city: 'Jundiaí', service: 'Criação de sites', km: 67, anchor: 'sites para logística e indústria em Jundiaí' },
-	{ path: '/criacao-de-sites-campinas', city: 'Campinas', service: 'Criação de sites', km: 77, anchor: 'como se destacar no Google em Campinas' },
+	// 28/11/2026: as páginas de cidade de criação de sites foram para rankingfixer.com/pt (301); sobram os
+	// atendimentos locais, que agora vivem lá
+	{ path: 'https://rankingfixer.com/pt/consultoria-seo-sorocaba', city: 'Sorocaba', service: 'Sites e SEO', km: 0, anchor: 'sites, otimização de sites e SEO local para empresas de Sorocaba e região' },
 	{ path: 'https://rankingfixer.com/pt/consultoria-seo-sao-paulo', city: 'São Paulo', service: 'Consultoria de SEO', km: 84, anchor: 'SEO técnico para empresas da capital paulista' }
 ] as const;
 
@@ -279,7 +268,6 @@ export const siteGroups: { id: string; title: string; entries: SiteEntry[] }[] =
 		id: 'cidades',
 		title: 'Atendimento por cidade',
 		entries: [
-			{ href: regionPage.path, text: 'Sorocaba e região (raio de 90 km)', note: 'atendimento por distância e demanda por cidade' },
 			...cityPages.map((c) => ({
 				href: c.path,
 				text: `${c.service} em ${c.city}`,
@@ -302,8 +290,6 @@ export const siteGroups: { id: string; title: string; entries: SiteEntry[] }[] =
 // Palavras-chave de cada página (meta keywords e keywords do schema), do mapa de keywords da análise
 export const pageKeywords: Record<string, string[]> = {
 	'/': ['Calebe Araujo', 'desenvolvedor full stack', 'tech lead', 'consultor de SEO técnico', 'especialista em SEO', 'desenvolvedor web', 'software sob medida', 'Sorocaba'],
-	'/criacao-de-sites': ['criação de sites', 'criação de sites profissionais', 'desenvolvimento de sites', 'site institucional', 'site para empresa'],
-	'/criacao-de-landing-page': ['criação de landing page', 'landing page profissional', 'landing page de alta conversão', 'landing page para empresas', 'landing page preço', 'landing page para Google Ads'],
 	'/desenvolvimento-de-sistemas-web': ['desenvolvimento de sistemas web', 'software sob medida', 'software personalizado', 'sistema personalizado para empresa', 'integração de sistemas', 'APIs REST'],
 	'/site-gratis-para-empresas': ['site grátis para empresas', 'site gratuito para empresa', 'criar site grátis', 'site profissional grátis', 'site grátis com domínio próprio', 'hospedagem de site grátis'],
 	'/site-para-advogado': ['site para advogado', 'site para escritório de advocacia', 'Provimento 205/2021', 'publicidade na advocacia', 'site de advocacia grátis'],
@@ -312,12 +298,6 @@ export const pageKeywords: Record<string, string[]> = {
 	'/site-para-nutricionista': ['site para nutricionista', 'site para nutricionistas', 'código de ética do nutricionista', 'antes e depois nutricionista', 'site de nutrição grátis'],
 	'/crm-personalizado': ['CRM personalizado', 'CRM sob medida', 'quanto custa um CRM', 'CRM pronto ou personalizado', 'desenvolvimento de CRM', 'integração com CRM'],
 	'/desenvolvedor-full-stack-sorocaba': ['desenvolvedor full stack Sorocaba', 'tech lead Sorocaba', 'desenvolvedor Angular', 'desenvolvedor Node.js', 'desenvolvedor web Sorocaba', 'currículo desenvolvedor full stack'],
-	'/sorocaba-e-regiao': ['criação de sites região de Sorocaba', 'SEO interior de São Paulo', 'atendimento em Sorocaba e região'],
-	'/criacao-de-sites-sorocaba': ['criação de sites Sorocaba', 'site para empresa em Sorocaba', 'desenvolvedor web Sorocaba'],
-	'/criacao-de-sites-itu': ['criação de sites Itu', 'site para turismo em Itu', 'site para empresa em Itu'],
-	'/criacao-de-sites-indaiatuba': ['criação de sites Indaiatuba', 'SEO Indaiatuba', 'otimização de sites Indaiatuba', 'agência de SEO Indaiatuba', 'marketing digital Indaiatuba'],
-	'/criacao-de-sites-jundiai': ['criação de sites Jundiaí', 'site para empresa de logística', 'site industrial Jundiaí'],
-	'/criacao-de-sites-campinas': ['criação de sites Campinas SP', 'desenvolvimento de sites Campinas', 'SEO local Campinas', 'como aparecer no Google em Campinas'],
 	'/seo-para-ia': ['SEO para IA', 'SEO para inteligência artificial', 'GEO', 'GEO vs SEO', 'como aparecer no ChatGPT', 'AI Overviews'],
 	'/ai-mode-e-ai-overview': ['AI Mode', 'AI Mode Google', 'Modo IA do Google', 'AI Overview', 'AI Overviews', 'Visão geral criada por IA'],
 	'/site-para-dentista': ['site para dentista', 'site para clínica odontológica', 'site para consultório odontológico', 'marketing odontológico', 'Resolução CFO 196/2019', 'SEO para dentistas'],
